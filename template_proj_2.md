@@ -28,8 +28,9 @@
 
 <div align="center">
 
-```
-Сюжет ──▶ Картинки ──▶ Механики ──▶ Код ──▶ Стиль ──▶ Сборка
+```mermaid
+flowchart LR
+    A[📖 Сюжет] --> B[🎨 Картинки] --> C[⚙️ Механики] --> D[💻 Код] --> E[🎭 Стиль] --> F[🚀 Сборка]
 ```
 
 </div>
@@ -269,13 +270,94 @@
 
 ### 🎮 Референсы и примеры игр
 
+#### 🌟 Классика жанра (простые, читаемые, идеальны для обучения)
+
+| Репозиторий | О чём |
+|:---|:---|
+| [**chvin/react-tetris**](https://github.com/chvin/react-tetris) | Классический тетрис на React |
+| [**jakesgordon/javascript-tetris**](https://github.com/jakesgordon/javascript-tetris) | Чистый JS-тетрис без библиотек |
+| [**end3r/Gamedev-Canvas-workshop**](https://github.com/end3r/Gamedev-Canvas-workshop) | Воркшоп по canvas: кирпичи, змейка |
+| [**patorjk/JavaScript-Snake**](https://github.com/patorjk/JavaScript-Snake) | Змейка на canvas — минималистично |
+| [**CodeExplainedRepo/Snake-JavaScript**](https://github.com/CodeExplainedRepo/Snake-JavaScript) | Змейка с понятным кодом |
+| [**CodeExplainedRepo/Tetris-JavaScript**](https://github.com/CodeExplainedRepo/Tetris-JavaScript) | Тетрис с объяснениями |
+| [**CodeExplainedRepo/Ping-Pong-JavaScript**](https://github.com/CodeExplainedRepo/Ping-Pong-JavaScript) | Пинг-понг — идеально для первого урока |
+| [**CodeExplainedRepo/Breakout-JavaScript**](https://github.com/CodeExplainedRepo/Breakout-JavaScript) | Арканоид/брейкаут |
+| [**CodeExplainedRepo/Flappy-Bird-JavaScript**](https://github.com/CodeExplainedRepo/Flappy-Bird-JavaScript) | Флэппи-бёрд на canvas |
+
+#### 🚀 Аркады и платформеры
+
+| Репозиторий | О чём |
+|:---|:---|
+| [**straker/angry-birds**](https://github.com/straker/angry-birds) | Физика на canvas |
+| [**straker/angry-birds-2**](https://github.com/straker/angry-birds-2) | Продолжение с улучшениями |
+| [**kittykatattack/learningPixi**](https://github.com/kittykatattack/learningPixi) | Туториал по Pixi.js — 2D-игры |
+| [**photonstorm/phaser**](https://github.com/photonstorm/phaser) | Phaser — популярный фреймворк для 2D |
+| [**photonstorm/phaser3-examples**](https://github.com/photonstorm/phaser3-examples) | Примеры игр на Phaser 3 |
+| [**kittykatattack/hexi**](https://github.com/kittykatattack/hexi) | Мини-фреймворк для игр |
+| [**jslegenddev/phaser-game**](https://github.com/jslegenddev/phaser-game) | Пример платформера |
+| [**mozdevs/games**](https://github.com/mozdevs/games) | Коллекция мини-игр от Mozilla |
+| [**Matt-Esch/Matt-Esch.github.io**](https://github.com/Matt-Esch/Matt-Esch.github.io) | Демки на canvas |
+
+#### 🧠 Головоломки и кликеры
+
+| Репозиторий | О чём |
+|:---|:---|
+| [**f/list-of-games**](https://github.com/f/list-of-games) | Огромный список open-source игр |
+| [**Roobyx/2048**](https://github.com/Roobyx/2048) | 2048 — простая логика |
+| [**gabrielecirulli/2048**](https://github.com/gabrielecirulli/2048) | Оригинальная 2048 |
+| [**LeaVerou/2048**](https://github.com/LeaVerou/2048) | 2048 с акцентом на CSS |
+| [**codekirei/2048**](https://github.com/codekirei/2048) | Ещё одна реализация |
+| [**tehnolog/sudoku**](https://github.com/tehnolog/sudoku) | Судоку на JS |
+| [**ellisonleao/simple-sudoku**](https://github.com/ellisonleao/simple-sudoku) | Простая судоку |
+| [**f/puzzle**](https://github.com/f/puzzle) | Пятнашки |
+
+#### 🕹 Ретро и необычное
+
+| Репозиторий | О чём |
+|:---|:---|
+| [**pixijs/pixijs**](https://github.com/pixijs/pixijs) | PixiJS — быстрый 2D-рендер |
+| [**pixijs/pixi.js**](https://github.com/pixijs/pixijs) | (то же, актуальный репо) |
+| [**kittykatattack/learningPixi**](https://github.com/kittykatattack/learningPixi) | Гайд по Pixi |
+| [**gamelab/kiwi.js**](https://github.com/gamelab/kiwi.js) | Kiwi.js — игровой движок |
+| [**melonjs/melonJS**](https://github.com/melonjs/melonJS) | MelonJS — лёгкий движок |
+| [**craftyjs/Crafty**](https://github.com/craftyjs/Crafty) | Crafty — компонентный движок |
+| [**babylonjs/Babylon.js**](https://github.com/BabylonJS/Babylon.js) | 3D на JS (для вдохновения) |
+| [**threejs/three.js**](https://github.com/mrdoob/three.js) | Three.js — 3D в браузере |
+
+#### 📚 Обучающие подборки и воркшопы
+
 | Репозиторий | О чём |
 |:---|:---|
 | [**mdn/beginner-html-site-styled**](https://github.com/mdn/beginner-html-site-styled) | Простой старт по HTML/CSS |
-| [**chvin/react-tetris**](https://github.com/chvin/react-tetris) | Классический тетрис (для вдохновения) |
-| [**end3r/Gamedev-Canvas-workshop**](https://github.com/end3r/Gamedev-Canvas-workshop) | Воркшоп по canvas-играм (кирпичи, змейка) |
-| [**jakesgordon/javascript-tetris**](https://github.com/jakesgordon/javascript-tetris) | Чистый JS-тетрис |
-| [**straker/angry-birds**](https://github.com/straker/angry-birds) | Физика на canvas |
+| [**mdn/learning-area**](https://github.com/mdn/learning-area) | Примеры для обучения вебу |
+| [**mdn/game-development**](https://github.com/mdn/game-development) | MDN о разработке игр |
+| [**mdn/canvas-api**](https://github.com/mdn/canvas-api) | Всё про canvas |
+| [**freeCodeCamp/freeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp) | Задачи по JS |
+| [**goldbergyoni/nodebestpractices**](https://github.com/goldbergyoni/nodebestpractices) | Про структуру кода (для учителя) |
+| [**dwyl/learn-javascript**](https://github.com/dwyl/learn-javascript) | Учим JS по шагам |
+| [**workshopper/javascripting**](https://github.com/workshopper/javascripting) | Интерактивный JS-воркшоп |
+
+#### 🎬 Видео-референсы (YouTube-каналы с кодовыми играми)
+
+| Канал | О чём |
+|:---|:---|
+| [**Chris Courses**](https://www.youtube.com/@ChrisCourses) | Canvas-игры с нуля |
+| [**Kenny Yip Coding**](https://www.youtube.com/@KennyYipCoding) | Много простых JS-игр |
+| [**Coding with Russ**](https://www.youtube.com/@CodingWithRuss) | Аркады на canvas |
+| [**Web Dev Simplified**](https://www.youtube.com/@WebDevSimplified) | Основы JS через игры |
+| [**Traversy Media**](https://www.youtube.com/@TraversyMedia) | Практические проекты |
+
+#### 🏆 Подборки «топ игр на GitHub»
+
+| Репозиторий | О чём |
+|:---|:---|
+| [**leereilly/games**](https://github.com/leereilly/games) | Гигантский список игр на GitHub |
+| [**Calinou/awesome-gamedev**](https://github.com/Calinou/awesome-gamedev) | Awesome-список по геймдеву |
+| [**ellisonleao/magictools**](https://github.com/ellisonleao/magictools) | Инструменты для игр |
+| [**Kavex/GameDev-Resources**](https://github.com/Kavex/GameDev-Resources) | Ресурсы для разработки игр |
+| [**rafaelstz/awesome-games**](https://github.com/rafaelstz/awesome-games) | Ещё одна подборка |
+
+---
 
 ### 🎨 Ресурсы и ассеты
 
@@ -285,14 +367,13 @@
 | [**opengameart.org**](https://opengameart.org) | Открытая графика и звуки |
 | [**itch.io/game-assets/free**](https://itch.io/game-assets/free) | Бесплатные тайлсеты и спрайты |
 | [**google/fonts**](https://github.com/google/fonts) | Шрифты (в т.ч. Press Start 2P) |
+| [**craftpix.net/freebies**](https://craftpix.net/freebies/) | Бесплатные ассеты для 2D-игр |
+| [**gameartguppy.com**](https://www.gameartguppy.com) | Бесплатная графика для игр |
+| [**freesound.org**](https://freesound.org) | Звуки (CC-лицензии) |
+| [**sfxr.me**](https://sfxr.me) | Генератор ретро-звуков онлайн |
+| [**cooltext.com**](https://cooltext.com) | Логотипы и надписи для игр |
 
-### 📖 Обучение и примеры кода
-
-| Репозиторий | О чём |
-|:---|:---|
-| [**mdn/learning-area**](https://github.com/mdn/learning-area) | Примеры для обучения вебу |
-| [**goldbergyoni/nodebestpractices**](https://github.com/goldbergyoni/nodebestpractices) | Про структуру кода (для учителя) |
-| [**freeCodeCamp/freeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp) | Задачи по JS |
+---
 
 ### 🧠 Промпт-инжиниринг
 
@@ -300,6 +381,9 @@
 |:---|:---|
 | [**dair-ai/Prompt-Engineering-Guide**](https://github.com/dair-ai/Prompt-Engineering-Guide) | Большой гайд по промптам |
 | [**f/awesome-chatgpt-prompts**](https://github.com/f/awesome-chatgpt-prompts) | Коллекция промптов |
+| [**mattnigh/ChatGPT3-Free-Prompt-List**](https://github.com/mattnigh/ChatGPT3-Free-Prompt-List) | Бесплатный список промптов |
+| [**promptslab/Awesome-Prompt-Engineering**](https://github.com/promptslab/Awesome-Prompt-Engineering) | Awesome-подборка |
+| [**brexhq/prompt-engineering**](https://github.com/brexhq/prompt-engineering) | Практические советы |
 
 ---
 
@@ -345,6 +429,14 @@ my-game/
 <td>🌐</td>
 <td>Опубликовать игру на <b>GitHub Pages</b> — и показать друзьям по ссылке</td>
 </tr>
+<tr>
+<td>🎨</td>
+<td>Нарисовать собственные спрайты в <a href="https://www.piskelapp.com">Piskel</a> или <a href="https://www.aseprite.org">Aseprite</a></td>
+</tr>
+<tr>
+<td>🎵</td>
+<td>Добавить музыку с <a href="https://opengameart.org">OpenGameArt</a></td>
+</tr>
 </table>
 
 ---
@@ -357,80 +449,5 @@ my-game/
 
 <br><br>
 
-*Конспект собран по итогам урока. Если найдёшь ошибку или захочешь улучшить — присылай pull request.* 🚀
-
-<sub>Сделано с ❤️ для ребят и их наставников</sub>
 
 </div>
-
----
-
-## 🧩 Что именно добавлено и почему это работает
-
-**1. HTML-баннер в шапке**
-```html
-<div align="center"> ... </div>
-```
-Центрирует всё содержимое — GitHub это поддерживает нативно. Заголовок + бейджи + цитата + навигация создают ощущение «настоящего проекта».
-
-**2. Бейджи через shields.io**
-```
-https://img.shields.io/badge/текст-цвет?style=for-the-badge&labelColor=0d1117
-```
-- `style=for-the-badge` — крупные «плашки» как в топовых репозиториях
-- `labelColor=0d1117` — тёмный фон под цвет GitHub Dark
-- Эмодзи прямо в тексте бейджа (`⏱_урок`) — работает без картинок
-
-**3. Callout-блоки GitHub**
-```markdown
-> [!NOTE]
-> [!TIP]
-> [!IMPORTANT]
-> [!WARNING]
-```
-GitHub рендерит их как **цветные плашки** с иконкой. Это свежий синтаксис (с 2023), выглядит очень дорого.
-
-**4. Сворачиваемые секции `<details>`**
-```html
-<details open>
-<summary><b>📜 Промпт-шаблон</b></summary>
-...
-</details>
-```
-Длинные промпты не растягивают документ, но раскрываются одним кликом. `open` = раскрыто по умолчанию.
-
-**5. Якорная навигация**
-```html
-<a href="#-план-урока">🗺️ План</a>
-```
-GitHub сам создаёт ID для заголовков. Эмодзи в заголовке → эмодзи в ссылке (поэтому `#-план-урока` с ведущим дефисом).
-
-**6. Таблицы с выравниванием**
-```html
-<th align="center">❌ Плохо</th>
-```
-Позволяет точно управлять видом — GitHub рендерит таблицы чисто и аккуратно.
-
-**7. ASCII-схема пайплайна**
-```
-Сюжет ──▶ Картинки ──▶ Механики ──▶ Код ──▶ Стиль ──▶ Сборка
-```
-Использует символы `──▶` вместо `->` — выглядит как настоящая блок-схема прямо в markdown.
-
-**8. Финальный «футер» с бейджами**
-Визуально завершает документ — как в хороших README у популярных проектов.
-
-**Что ещё можно добавить (если захочешь совсем мощно):**
-
-- 🎬 **GIF-демо** в шапку: `<img src="demo.gif" width="600" />`
-- 🗂 **Mermaid-диаграмму** вместо ASCII:
-  ````markdown
-  ```mermaid
-  flowchart LR
-    A[Сюжет] --> B[Картинки] --> C[Механики] --> D[Код] --> E[Стиль]
-  ```
-  ````
-  GitHub рендерит mermaid из коробки — получится живая диаграмма.
-- 🌈 **Тематические секции** через HTML-таблицы с фоновыми бейджами вместо обычных заголовков.
-
-Скажи, если хочешь — соберу **финальный файл целиком** с Mermaid-диаграммой и GIF-демо сверху. 🚀
